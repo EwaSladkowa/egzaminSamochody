@@ -1,0 +1,4 @@
+1.SELECT `marka`, `model`, `cena` FROM `pojazdy` WHERE marka LIKE "BM" GROUP BY cena ORDER BY cena DESC LIMIT 15;
+2.SELECT AVG(cena) as 'Średnia cena',MAX(cena),model AS 'Maksymalna cena' FROM `pojazdy` WHERE model LIKE 'meta' GROUP BY model ORDER BY cena;
+3.SELECT `marka`, `model`, `cena`,kolory.nazwa,kolory.doplata FROM `pojazdy`,`kolory` WHERE kolory.id = pojazdy.kolor AND model LIKE 'alfa';
+4.SELECT `marka`, `model`, `cena` FROM `pojazdy` GROUP BY model ORDER BY RAND() LIMIT 2;

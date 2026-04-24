@@ -1,0 +1,66 @@
+* {
+  text-align: center;
+  font-family: Helvetica, sans-serif;
+}
+
+header,
+footer,
+.nav {
+  color: white;
+  padding: 2px;
+}
+
+header,
+footer {
+  background-color: DarkGreen;
+}
+
+.nav {
+  background-color: ForestGreen;
+}
+
+section,
+aside {
+  background-color: LightGreen;
+  width: 33.3%;
+  height: 550px;
+  padding-top: 10px;
+  overflow-y: scroll;
+}
+
+h2,
+h3 {
+  width: 33%;
+  display: inline-block;
+}
+
+table,
+th,
+td {
+  border-color: DarkGreen;
+  border: 1px;
+  border-style: solid;
+}
+table {
+  width: 90%;
+  border-collapse: collapse;
+}
+
+.srodek > table > tbody > tr > td > img {
+  width: 95%;
+  border-radius: 8px;
+  display: block;
+}
+
+.tr:hover {
+  background-color: ForestGreen;
+}
+.blokGl {
+  display: flex;
+}
+
+.prawo{
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
